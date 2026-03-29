@@ -1,0 +1,35 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+build/
+
+# Tomcat
+/Servers/
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# Uploaded files
+WebContent/assets/uploads/*
+!WebContent/assets/uploads/.gitkeep
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+*.iml
+.idea/
